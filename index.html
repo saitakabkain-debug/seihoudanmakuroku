@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>東方Project 6作品オマージュ集 - 紅魔郷・妖々夢・風神録・地霊殿・星蓮船・輝針城</title>
+<title>東方Project 6作品オマージュ集 - 紅魔郷・妖々夢・永夜抄・風神録・地霊殿・星蓮船</title>
 <style>
   * {
     box-sizing: border-box;
@@ -80,14 +80,14 @@
     background: rgba(15, 3, 7, 0.68);
     border: 1px solid #4f1120;
     border-radius: 4px;
-    padding: 5px 9px;
-    margin-bottom: 5px;
+    padding: 6px 9px;
+    margin-bottom: 6px;
   }
   .stat-row {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin: 2px 0;
+    margin: 2.5px 0;
   }
   .stat-label {
     color: #d69aa8;
@@ -127,14 +127,6 @@
     background: linear-gradient(90deg, #f59e0b 0%, #fde047 50%, #ffffff 100%);
     box-shadow: 0 0 12px #fde047;
   }
-  .mechanic-badge {
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.16);
-    border-radius: 4px;
-    padding: 5px 8px;
-    margin-bottom: 5px;
-    font-size: 10.5px;
-  }
   .btn-mini {
     background: #4a1020;
     color: #ffe5ec;
@@ -151,7 +143,7 @@
   }
   .btn-side-action {
     width: 100%;
-    padding: 5px;
+    padding: 6px;
     font-size: 11.5px;
     font-weight: bold;
     letter-spacing: 1px;
@@ -160,7 +152,7 @@
     color: #ffe5ec;
     border-radius: 4px;
     cursor: pointer;
-    margin-bottom: 4px;
+    margin-bottom: 5px;
   }
   .btn-side-action:hover {
     filter: brightness(1.18);
@@ -168,10 +160,10 @@
   .controls-box {
     font-size: 10px;
     color: #e0b8c2;
-    line-height: 1.4;
+    line-height: 1.45;
     background: rgba(15, 3, 7, 0.6);
     border: 1px solid #4a1020;
-    padding: 5px 8px;
+    padding: 6px 8px;
     border-radius: 4px;
   }
   .controls-box kbd {
@@ -253,10 +245,10 @@
   }
   .work-card .boss-info {
     font-size: 9.5px;
-    line-height: 1.28;
+    line-height: 1.32;
     color: #f8fafc;
     background: rgba(0, 0, 0, 0.4);
-    padding: 3px 5px;
+    padding: 4px 5px;
     border-radius: 4px;
   }
   .work-koumakyou {
@@ -270,6 +262,12 @@
     border-color: #f472b6;
   }
   .work-youyoumu:hover { box-shadow: 0 0 16px rgba(244, 114, 182, 0.65); }
+
+  .work-eiyashou {
+    background: linear-gradient(145deg, #1e1b4b 0%, #2e1065 100%);
+    border-color: #a78bfa;
+  }
+  .work-eiyashou:hover { box-shadow: 0 0 16px rgba(167, 139, 250, 0.65); }
 
   .work-fuujinroku {
     background: linear-gradient(145deg, #422006 0%, #142615 100%);
@@ -288,12 +286,6 @@
     border-color: #c084fc;
   }
   .work-seirensen:hover { box-shadow: 0 0 16px rgba(192, 132, 252, 0.65); }
-
-  .work-kishinjou {
-    background: linear-gradient(145deg, #1e3a8a 0%, #312e81 100%);
-    border-color: #60a5fa;
-  }
-  .work-kishinjou:hover { box-shadow: 0 0 16px rgba(96, 165, 250, 0.65); }
 
   /* 特大「満身創痍」スタイル */
   .manshin-soui {
@@ -375,9 +367,20 @@
     border: 1px solid #0284c7;
     border-radius: 4px;
     padding: 5px 8px;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
     width: 100%;
     line-height: 1.35;
+  }
+  .phantasm-info {
+    font-size: 10px;
+    color: #f9a8d4;
+    background: rgba(190, 24, 93, 0.22);
+    border: 1px solid #f472b6;
+    border-radius: 4px;
+    padding: 5px 8px;
+    margin-bottom: 8px;
+    width: 100%;
+    line-height: 1.38;
   }
   .btn-start {
     background: linear-gradient(180deg, #d91e48 0%, #8a0e29 100%);
@@ -557,7 +560,7 @@
     <!-- 1) WORK SELECTION OVERLAY (6 WORKS) -->
     <div id="workSelectOverlay" class="overlay">
       <h2>東方Project 幻想郷弾幕録</h2>
-      <div class="tagline">遊ぶ作品を選択してください（全6作品 1～6面＋Extra 完全収録）</div>
+      <div class="tagline">遊ぶ作品を選択してください（全6作品 1～6面＋Extra収録）</div>
 
       <div class="work-grid">
         <div class="work-card work-koumakyou" onclick="selectWork('koumakyou')">
@@ -565,8 +568,8 @@
           <h3 style="color:#fda4af;">東方紅魔郷</h3>
           <div class="en-sub">Embodiment of Scarlet Devil</div>
           <div class="boss-info">
-            6面：レミリア / Ex：フランドール<br>
-            <span style="color:#fde047;">紅霧の夜＆高速連射</span>
+            6面：レミリア・スカーレット<br>
+            Ex：フランドール・スカーレット
           </div>
         </div>
 
@@ -576,7 +579,17 @@
           <div class="en-sub">Perfect Cherry Blossom</div>
           <div class="boss-info">
             6面：西行寺 幽々子 / Ex：八雲 藍<br>
-            <span style="color:#f472b6;">桜点「森羅結界」展開</span>
+            <span id="cardPhantasmTag" style="color:#fde047;">Ph：八雲 紫（条件解放）</span>
+          </div>
+        </div>
+
+        <div class="work-card work-eiyashou" onclick="selectWork('eiyashou')">
+          <div class="th-num">TH08 // 永夜異変</div>
+          <h3 style="color:#c4b5fd;">東方永夜抄</h3>
+          <div class="en-sub">Imperishable Night</div>
+          <div class="boss-info">
+            6面：蓬莱山 輝夜<br>
+            Ex：藤原 妹紅
           </div>
         </div>
 
@@ -585,8 +598,8 @@
           <h3 style="color:#fcd34d;">東方風神録</h3>
           <div class="en-sub">Mountain of Faith</div>
           <div class="boss-info">
-            6面：八坂 神奈子 / Ex：洩矢 諏訪子<br>
-            <span style="color:#fbbf24;">信仰ゲージ＆霊撃強化</span>
+            6面：八坂 神奈子<br>
+            Ex：洩矢 諏訪子
           </div>
         </div>
 
@@ -595,8 +608,8 @@
           <h3 style="color:#6ee7b7;">東方地霊殿</h3>
           <div class="en-sub">Subterranean Animism</div>
           <div class="boss-info">
-            6面：霊烏路 空 / Ex：古明地 こいし<br>
-            <span style="color:#34d399;">地底交信＆核熱弾幕</span>
+            6面：霊烏路 空<br>
+            Ex：古明地 こいし
           </div>
         </div>
 
@@ -605,18 +618,8 @@
           <h3 style="color:#e9d5ff;">東方星蓮船</h3>
           <div class="en-sub">Undefined Fantastic Object</div>
           <div class="boss-info">
-            6面：聖 白蓮 / Ex：封獣 ぬえ<br>
-            <span style="color:#c084fc;">飛翔円盤＆法力弾幕</span>
-          </div>
-        </div>
-
-        <div class="work-card work-kishinjou" onclick="selectWork('kishinjou')">
-          <div class="th-num">TH14 // 異変の道具の逆襲</div>
-          <h3 style="color:#93c5fd;">東方輝針城</h3>
-          <div class="en-sub">Double Dealing Character</div>
-          <div class="boss-info">
-            6面：少名 針妙丸 / Ex：堀川 雷鼓<br>
-            <span style="color:#60a5fa;">万宝槌の魔力＆逆さ城</span>
+            6面：聖 白蓮<br>
+            Ex：封獣 ぬえ
           </div>
         </div>
       </div>
@@ -651,6 +654,8 @@
         <button class="diff-btn" data-diff="HARD" onclick="selectDiff('HARD')">HARD</button>
         <button class="diff-btn" data-diff="LUNATIC" onclick="selectDiff('LUNATIC')">LUNATIC</button>
       </div>
+
+      <div id="phantasmNotice" class="phantasm-info" style="display:none;"></div>
 
       <div id="beginnerNotice" class="beginner-info" style="display:none;">
         <strong>【初心者向けモード適用中】</strong><br>
@@ -814,14 +819,6 @@
         </div>
       </div>
 
-      <div class="mechanic-badge" id="workMechanicBox">
-        <div style="display:flex; justify-content:space-between; align-items:center;">
-          <span style="color:#fde047; font-weight:bold;" id="mechTitle">紅霧濃度</span>
-          <span style="font-family:monospace; color:#fff;" id="mechVal">100%</span>
-        </div>
-        <div style="font-size:9px; color:#d48c9e; margin-top:2px;" id="mechDesc">紅魔館の主が放つ深紅の霧</div>
-      </div>
-
       <div class="stat-block">
         <div class="stat-row">
           <span class="stat-label">POWER</span>
@@ -894,7 +891,7 @@ class SoundEngine {
         this.playSpell(true);
       }
     } catch (e) {
-      alert('音声ファイルの読み込みに失敗しました: ' + e.message);
+      console.warn('音声ファイルの読み込みに失敗しました:', e.message);
     }
   }
 
@@ -1112,19 +1109,19 @@ class SoundEngine {
     const workScales = {
       koumakyou: [293.66, 329.63, 349.23, 440.00, 466.16, 587.33, 659.25, 698.46],
       youyoumu:  [329.63, 369.99, 392.00, 493.88, 523.25, 659.25, 739.99, 783.99],
+      eiyashou:  [293.66, 349.23, 392.00, 440.00, 523.25, 587.33, 698.46, 783.99],
       fuujinroku:[261.63, 293.66, 349.23, 392.00, 440.00, 523.25, 587.33, 698.46],
       chireiden: [311.13, 349.23, 369.99, 466.16, 493.88, 622.25, 698.46, 739.99],
-      kaeizuka:  [349.23, 392.00, 440.00, 523.25, 587.33, 698.46, 783.99, 880.00],
-      kishinjou: [293.66, 349.23, 392.00, 440.00, 523.25, 587.33, 698.46, 783.99]
+      seirensen: [349.23, 392.00, 440.00, 523.25, 587.33, 698.46, 783.99, 880.00]
     };
 
     const patterns = {
       koumakyou: [0, 3, 4, 3, 5, 4, 3, 2, 0, 3, 5, 7, 6, 5, 4, 3],
       youyoumu:  [0, 2, 4, 5, 7, 5, 4, 2, 3, 4, 5, 7, 6, 4, 3, 2],
+      eiyashou:  [0, 3, 5, 7, 5, 3, 2, 0, 1, 3, 5, 7, 6, 5, 3, 1],
       fuujinroku:[0, 2, 3, 4, 5, 4, 3, 2, 0, 4, 5, 7, 5, 4, 2, 0],
       chireiden: [0, 4, 3, 4, 6, 4, 3, 1, 0, 4, 6, 7, 6, 4, 3, 2],
-      kaeizuka:  [0, 2, 4, 5, 4, 2, 1, 0, 2, 4, 6, 7, 6, 4, 3, 2],
-      kishinjou: [0, 3, 5, 7, 5, 3, 2, 0, 1, 3, 5, 7, 6, 5, 3, 1]
+      seirensen: [0, 2, 4, 5, 4, 2, 1, 0, 2, 4, 6, 7, 6, 4, 3, 2]
     };
 
     const tempoMs = isBoss ? 120 : 142;
@@ -1141,7 +1138,7 @@ class SoundEngine {
 
       const osc = this.ctx.createOscillator();
       const gain = this.ctx.createGain();
-      osc.type = ['youyoumu', 'seirensen'].includes(this.currentWork) ? 'triangle' : 'sawtooth';
+      osc.type = ['youyoumu', 'seirensen', 'eiyashou'].includes(this.currentWork) ? 'triangle' : 'sawtooth';
       osc.frequency.setValueAtTime(freq, now);
 
       const filter = this.ctx.createBiquadFilter();
@@ -1191,7 +1188,7 @@ document.getElementById('spellSeInput').addEventListener('change', (e) => {
 });
 
 // ============================================================================
-// 2. COMPLETE 6-WORK DATABASE (紅魔郷・妖々夢・風神録・地霊殿・花映塚・輝針城)
+// 2. COMPLETE 6-WORK DATABASE (紅魔郷・妖々夢・永夜抄・風神録・地霊殿・星蓮船)
 // ============================================================================
 const WORKS_DB = {
   koumakyou: {
@@ -1203,8 +1200,6 @@ const WORKS_DB = {
     themeAccent: '#ff1e56',
     themeGlow: 'rgba(220, 20, 60, 0.38)',
     bgEffect: 'scarlet_mist',
-    mechTitle: '紅霧濃度 (SCARLET MIST)',
-    mechDesc: '紅魔館の主が幻想郷を覆う真紅の霧',
     reimuDesc: '<strong>紅白の陰陽玉</strong><br>通常：本体札ショット<br>低速：前方展開＆封魔針<br>スペル：霊符「夢想封印」',
     marisaDesc: '<strong>ミニ八卦炉</strong><br>通常：本体スターショット<br>低速：前方展開＆レーザー<br>スペル：恋符「マスタースパーク」',
     stages: [
@@ -1314,8 +1309,6 @@ const WORKS_DB = {
     themeAccent: '#f472b6',
     themeGlow: 'rgba(244, 114, 182, 0.38)',
     bgEffect: 'sakura',
-    mechTitle: '森羅結界 (CHERRY BORDER)',
-    mechDesc: 'グレイズ＆撃破で結界展開（1回被弾無効＆弾消し）',
     reimuDesc: '<strong>紅白の陰陽玉</strong><br>通常：本体札ショット<br>低速：前方展開＆封魔針<br>スペル：霊符「夢想封印・散」',
     marisaDesc: '<strong>ミニ八卦炉</strong><br>通常：本体スターショット<br>低速：前方展開＆レーザー<br>スペル：魔符「スターダストレヴァリエ」',
     stages: [
@@ -1412,6 +1405,134 @@ const WORKS_DB = {
             { name: '「狐狗狸さんの契約」', isSpell: true, hp: 15200, type: 'qed495' }
           ]
         }
+      },
+      {
+        num: 8, name: 'PHANTASM STAGE', subtitle: 'ゆめうつつの境界 ～ Border of Phantasm',
+        bgTop: '#190a2e', bgBot: '#4a0e4e', accent: '#e879f9',
+        boss: {
+          id: 'yukari', name: '八雲 紫', title: '境界の妖怪',
+          color: '#e879f9', dress: '#6b21a8', hair: '#fef08a',
+          phases: [
+            { name: '通常攻撃', isSpell: false, hp: 8200, type: 'normal_ring' },
+            { name: '境符「四重結界」', isSpell: true, hp: 11500, type: 'elements' },
+            { name: '式神「八雲藍」', isSpell: true, hp: 13000, type: 'fourofakind' },
+            { name: '境界「夢と現の呪」', isSpell: true, hp: 14500, type: 'theworld' },
+            { name: '結界「生と死の境界」', isSpell: true, hp: 16200, type: 'redmagic' },
+            { name: '「紫奥義・弾幕結界」', isSpell: true, hp: 18500, type: 'qed495' }
+          ]
+        }
+      }
+    ]
+  },
+
+  // --------------------------------------------------------------------------
+  // TH08: 東方永夜抄 (Imperishable Night)
+  // --------------------------------------------------------------------------
+  eiyashou: {
+    id: 'eiyashou',
+    title: '東方永夜抄',
+    subtitle: '～ Imperishable Night.',
+    enShort: 'IMPERISHABLE NIGHT',
+    themeBorder: '#6366f1',
+    themeAccent: '#a78bfa',
+    themeGlow: 'rgba(167, 139, 250, 0.38)',
+    bgEffect: 'full_moon',
+    reimuDesc: '<strong>紅白の陰陽玉</strong><br>通常：本体札ショット<br>低速：前方展開＆封魔針<br>スペル：霊符「夢想封印」',
+    marisaDesc: '<strong>ミニ八卦炉</strong><br>通常：本体スターショット<br>低速：前方展開＆レーザー<br>スペル：恋符「マスタースパーク」',
+    stages: [
+      {
+        num: 1, name: 'STAGE 1', subtitle: '蛍火の行方 ～ Illusionary Night',
+        bgTop: '#09191f', bgBot: '#13383a', accent: '#4ade80',
+        boss: {
+          id: 'wriggle', name: 'リグル・ナイトバグ', title: '闇に蠢く光の蟲',
+          color: '#4ade80', dress: '#1e293b', hair: '#86efac',
+          phases: [
+            { name: '通常攻撃', isSpell: false, hp: 2800, type: 'normal_ring' },
+            { name: '蛍符「地上の流星」', isSpell: true, hp: 4100, type: 'spiral4' },
+            { name: '蠢符「リトルバグストーム」', isSpell: true, hp: 4900, type: 'aimed_fan' }
+          ]
+        }
+      },
+      {
+        num: 2, name: 'STAGE 2', subtitle: '人間の消える道 ～ Night Sparrow',
+        bgTop: '#240c24', bgBot: '#4a153b', accent: '#f472b6',
+        boss: {
+          id: 'mystia', name: 'ミスティア・ローレライ', title: '夜雀の怪',
+          color: '#f472b6', dress: '#be185d', hair: '#fbcfe8',
+          phases: [
+            { name: '通常攻撃', isSpell: false, hp: 3400, type: 'normal_ring' },
+            { name: '声符「梟の夜鳴声」', isSpell: true, hp: 5100, type: 'rainbow' },
+            { name: '蛾符「天蛾の蠱道」', isSpell: true, hp: 6000, type: 'flower9' }
+          ]
+        }
+      },
+      {
+        num: 3, name: 'STAGE 3', subtitle: '歴史喰いの懐郷 ～ Nostalgic Blood',
+        bgTop: '#0f172a', bgBot: '#1e3a8a', accent: '#38bdf8',
+        boss: {
+          id: 'keine', name: '上白沢 慧音', title: '知識と歴史の半獣',
+          color: '#38bdf8', dress: '#1d4ed8', hair: '#bae6fd',
+          phases: [
+            { name: '通常攻撃', isSpell: false, hp: 4200, type: 'normal_ring' },
+            { name: '産霊「ファーストピラミッド」', isSpell: true, hp: 6200, type: 'elements' },
+            { name: '始符「エフェメラリティ137」', isSpell: true, hp: 7200, type: 'icicle' }
+          ]
+        }
+      },
+      {
+        num: 4, name: 'STAGE 4', subtitle: '伝説の夢の国 ～ Maiden\'s Capriccio',
+        bgTop: '#2e0b16', bgBot: '#5c1428', accent: '#fb7185',
+        boss: {
+          id: 'reimu_boss', name: '博麗 霊夢', title: '楽園の素敵な巫女',
+          color: '#fb7185', dress: '#dc2626', hair: '#1f1218',
+          phases: [
+            { name: '通常攻撃', isSpell: false, hp: 5000, type: 'normal_ring' },
+            { name: '夢符「二重結界」', isSpell: true, hp: 7400, type: 'elements' },
+            { name: '神霊「夢想封印　瞬」', isSpell: true, hp: 8500, type: 'royalflare' }
+          ]
+        }
+      },
+      {
+        num: 5, name: 'STAGE 5', subtitle: '穢き世の美しき檻 ～ Lunatic Eyes',
+        bgTop: '#1e1b4b', bgBot: '#3b0764', accent: '#e879f9',
+        boss: {
+          id: 'reisen', name: '鈴仙・優曇華院・イナバ', title: '狂気の月の兎',
+          color: '#e879f9', dress: '#1e1b4b', hair: '#e9d5ff',
+          phases: [
+            { name: '通常攻撃', isSpell: false, hp: 5900, type: 'normal_ring' },
+            { name: '波符「赤眼催眠（マインドシェイカー）」', isSpell: true, hp: 8800, type: 'knives' },
+            { name: '狂夢「風狂の夢（ドリームワールド）」', isSpell: true, hp: 10100, type: 'theworld' }
+          ]
+        }
+      },
+      {
+        num: 6, name: 'STAGE 6', subtitle: '姫君の隠す夜空の珠 ～ Kaguya',
+        bgTop: '#17153b', bgBot: '#2e236c', accent: '#fde047',
+        boss: {
+          id: 'kaguya', name: '蓬莱山 輝夜', title: '永遠と須臾の罪人',
+          color: '#fde047', dress: '#be123c', hair: '#111827',
+          phases: [
+            { name: '通常攻撃', isSpell: false, hp: 6800, type: 'normal_ring' },
+            { name: '難題「龍の頸の玉 -五色の弾丸-」', isSpell: true, hp: 9800, type: 'rainbow' },
+            { name: '難題「仏の御石の鉢 -砕けぬ意思-」', isSpell: true, hp: 11200, type: 'meister' },
+            { name: '「永夜返し -夜明け-」', isSpell: true, hp: 13400, type: 'redmagic' }
+          ]
+        }
+      },
+      {
+        num: 7, name: 'EXTRA STAGE', subtitle: '蓬莱人形 ～ Reach for the Moon',
+        bgTop: '#2e0909', bgBot: '#6b1212', accent: '#fb923c',
+        boss: {
+          id: 'mokou', name: '藤原 妹紅', title: '蓬莱の人の形',
+          color: '#fb923c', dress: '#dc2626', hair: '#f8fafc',
+          phases: [
+            { name: '通常攻撃', isSpell: false, hp: 7500, type: 'normal_ring' },
+            { name: '時効「月のいはかさの呪い」', isSpell: true, hp: 10500, type: 'cranberry' },
+            { name: '不死「火の鳥　-鳳翼天翔-」', isSpell: true, hp: 12000, type: 'laevateinn' },
+            { name: '藤原「滅罪寺院傷」', isSpell: true, hp: 13600, type: 'fourofakind' },
+            { name: '「インペリシャブルシューティング」', isSpell: true, hp: 16000, type: 'qed495' }
+          ]
+        }
       }
     ]
   },
@@ -1425,10 +1546,8 @@ const WORKS_DB = {
     themeAccent: '#fbbf24',
     themeGlow: 'rgba(245, 158, 11, 0.38)',
     bgEffect: 'autumn_leaves',
-    mechTitle: '信仰ゲージ (FAITH)',
-    mechDesc: '高い信仰心により得点アイテム価値＆霊撃威力が上昇',
-    reimuDesc: '<strong>誘導装備＆前方集中</strong><br>通常：本体札ショット<br>低速：前方展開＆封魔針<br>スペル：霊符「夢想封印」',
-    marisaDesc: '<strong>高威力レーザー装備</strong><br>通常：本体スターショット<br>低速：前方展開＆レーザー<br>スペル：恋符「マスタースパーク」',
+    reimuDesc: '<strong>紅白の陰陽玉</strong><br>通常：本体札ショット<br>低速：前方展開＆封魔針<br>スペル：霊符「夢想封印」',
+    marisaDesc: '<strong>ミニ八卦炉</strong><br>通常：本体スターショット<br>低速：前方展開＆レーザー<br>スペル：恋符「マスタースパーク」',
     stages: [
       {
         num: 1, name: 'STAGE 1', subtitle: '八百万の秋神 ～ Autumn God',
@@ -1536,10 +1655,8 @@ const WORKS_DB = {
     themeAccent: '#10b981',
     themeGlow: 'rgba(16, 185, 129, 0.38)',
     bgEffect: 'subterranean',
-    mechTitle: '地底交信強度 (COMM)',
-    mechDesc: 'グレイズ＆撃破で交信強度が上昇しスコア倍率アップ',
-    reimuDesc: '<strong>紫・萃香・文 支援装備</strong><br>通常：本体札ショット<br>低速：前方展開＆封魔針<br>スペル：霊符「夢想封印」',
-    marisaDesc: '<strong>アリス・パチュリー・にとり 支援</strong><br>通常：本体スターショット<br>低速：前方展開＆レーザー<br>スペル：恋符「マスタースパーク」',
+    reimuDesc: '<strong>紅白の陰陽玉</strong><br>通常：本体札ショット<br>低速：前方展開＆封魔針<br>スペル：霊符「夢想封印」',
+    marisaDesc: '<strong>ミニ八卦炉</strong><br>通常：本体スターショット<br>低速：前方展開＆レーザー<br>スペル：恋符「マスタースパーク」',
     stages: [
       {
         num: 1, name: 'STAGE 1', subtitle: '地底の縦穴 ～ Deep Vertical Shaft',
@@ -1638,9 +1755,6 @@ const WORKS_DB = {
     ]
   },
 
-  // --------------------------------------------------------------------------
-  // TH12: 東方星蓮船 (Undefined Fantastic Object)
-  // --------------------------------------------------------------------------
   seirensen: {
     id: 'seirensen',
     title: '東方星蓮船',
@@ -1650,10 +1764,8 @@ const WORKS_DB = {
     themeAccent: '#c084fc',
     themeGlow: 'rgba(192, 132, 252, 0.38)',
     bgEffect: 'ufo_aura',
-    mechTitle: '飛翔円盤共鳴 (UFO RESONANCE)',
-    mechDesc: '法力と円盤の共鳴度。グレイズ＆撃破で高まり得点効率が上昇',
-    reimuDesc: '<strong>博麗の巫女・陰陽法力</strong><br>通常：本体札ショット<br>低速：前方展開＆封魔針<br>スペル：霊符「夢想封印」',
-    marisaDesc: '<strong>普通の魔法使い・星辰法力</strong><br>通常：本体スターショット<br>低速：前方展開＆レーザー<br>スペル：恋符「マスタースパーク」',
+    reimuDesc: '<strong>紅白の陰陽玉</strong><br>通常：本体札ショット<br>低速：前方展開＆封魔針<br>スペル：霊符「夢想封印」',
+    marisaDesc: '<strong>ミニ八卦炉</strong><br>通常：本体スターショット<br>低速：前方展開＆レーザー<br>スペル：恋符「マスタースパーク」',
     stages: [
       {
         num: 1, name: 'STAGE 1', subtitle: '宙を舞うUFO ～ Flying Fantastica',
@@ -1750,124 +1862,11 @@ const WORKS_DB = {
         }
       }
     ]
-  },
-
-  // --------------------------------------------------------------------------
-  // TH14: 東方輝針城 (Double Dealing Character)
-  // --------------------------------------------------------------------------
-  kishinjou: {
-    id: 'kishinjou',
-    title: '東方輝針城',
-    subtitle: '～ Double Dealing Character.',
-    enShort: 'DOUBLE DEALING CHARACTER',
-    themeBorder: '#2563eb',
-    themeAccent: '#60a5fa',
-    themeGlow: 'rgba(96, 165, 250, 0.38)',
-    bgEffect: 'mallet_stars',
-    mechTitle: '万宝槌魔力 (MALLET POWER)',
-    mechDesc: '打ち出の小槌の魔力増幅。アイテム引き寄せ＆スペル威力上昇',
-    reimuDesc: '<strong>博麗の巫女・小槌共振</strong><br>通常：本体札ショット<br>低速：前方展開＆封魔針<br>スペル：霊符「夢想封印」',
-    marisaDesc: '<strong>普通の魔法使い・小槌共振</strong><br>通常：本体スターショット<br>低速：前方展開＆レーザー<br>スペル：恋符「マスタースパーク」',
-    stages: [
-      {
-        num: 1, name: 'STAGE 1', subtitle: '逆さ城の川辺 ～ Mermaid of the River',
-        bgTop: '#082f49', bgBot: '#1e3a8a', accent: '#38bdf8',
-        boss: {
-          id: 'wakasagihime', name: 'わかさぎ姫', title: '川の魚妖',
-          color: '#38bdf8', dress: '#0284c7', hair: '#7dd3fc',
-          phases: [
-            { name: '通常攻撃', isSpell: false, hp: 2800, type: 'normal_ring' },
-            { name: '水符「ルナティックレッドスラップ」', isSpell: true, hp: 4100, type: 'spiral4' },
-            { name: '魚符「迅瀬の魚」', isSpell: true, hp: 4900, type: 'aimed_fan' }
-          ]
-        }
-      },
-      {
-        num: 2, name: 'STAGE 2', subtitle: 'ろくろ首の怪 ～ Rokurokubi',
-        bgTop: '#2e101d', bgBot: '#4c1d4b', accent: '#f43f5e',
-        boss: {
-          id: 'sekibanki', name: '赤蛮奇', title: 'ろくろ首の妖怪',
-          color: '#f43f5e', dress: '#1f2937', hair: '#dc2626',
-          phases: [
-            { name: '通常攻撃', isSpell: false, hp: 3400, type: 'normal_ring' },
-            { name: '首符「ろくろ首の飛翔」', isSpell: true, hp: 5100, type: 'knives' },
-            { name: '飛頭「ナインヘッド」', isSpell: true, hp: 6000, type: 'flower9' }
-          ]
-        }
-      },
-      {
-        num: 3, name: 'STAGE 3', subtitle: '満月の狼男 ～ Werewolf of Moon',
-        bgTop: '#1e1b4b', bgBot: '#312e81', accent: '#fbbf24',
-        boss: {
-          id: 'kagerou', name: '今泉 影狼', title: '竹林の狼女',
-          color: '#fbbf24', dress: '#991b1b', hair: '#fde047',
-          phases: [
-            { name: '通常攻撃', isSpell: false, hp: 4200, type: 'normal_ring' },
-            { name: '満月「フルムーンロア」', isSpell: true, hp: 6200, type: 'aimed_fan' },
-            { name: '狼符「スターリングパック」', isSpell: true, hp: 7200, type: 'elements' }
-          ]
-        }
-      },
-      {
-        num: 4, name: 'STAGE 4', subtitle: '付喪神の楽団 ～ Tsukumogami',
-        bgTop: '#172554', bgBot: '#1e293b', accent: '#c084fc',
-        boss: {
-          id: 'benben', name: '九十九 弁々', title: '琵琶の付喪神',
-          color: '#c084fc', dress: '#4338ca', hair: '#93c5fd',
-          phases: [
-            { name: '通常攻撃', isSpell: false, hp: 5000, type: 'normal_ring' },
-            { name: '楽符「平家琵琶の調べ」', isSpell: true, hp: 7400, type: 'rainbow' },
-            { name: '琴符「諸行無常の響き」', isSpell: true, hp: 8500, type: 'royalflare' }
-          ]
-        }
-      },
-      {
-        num: 5, name: 'STAGE 5', subtitle: '逆さ城の天守 ～ Seija Kijin',
-        bgTop: '#290d18', bgBot: '#1e1b4b', accent: '#fb7185',
-        boss: {
-          id: 'seija', name: '鬼人 正邪', title: 'あまのじゃく',
-          color: '#fb7185', dress: '#111827', hair: '#1f2937',
-          phases: [
-            { name: '逆転「リバースヒエラルキー」', isSpell: true, hp: 8800, type: 'theworld' },
-            { name: '逆弓「天の邪鬼の逆襲」', isSpell: true, hp: 10100, type: 'gungnir' }
-          ]
-        }
-      },
-      {
-        num: 6, name: 'STAGE 6', subtitle: '小人の王と打ち出の小槌 ～ Inchling King',
-        bgTop: '#0f172a', bgBot: '#1d4ed8', accent: '#60a5fa',
-        boss: {
-          id: 'shinmyoumaru', name: '少名 針妙丸', title: '小人の末裔',
-          color: '#60a5fa', dress: '#38bdf8', hair: '#93c5fd',
-          phases: [
-            { name: '通常攻撃', isSpell: false, hp: 6800, type: 'normal_ring' },
-            { name: '小人「一寸法師の悪戯」', isSpell: true, hp: 9800, type: 'icicle' },
-            { name: '宝槌「崇め尊べ打ち出の小槌」', isSpell: true, hp: 11200, type: 'meister' },
-            { name: '「大きくなあれ」', isSpell: true, hp: 13400, type: 'redmagic' }
-          ]
-        }
-      },
-      {
-        num: 7, name: 'EXTRA STAGE', subtitle: '二番煎じの太鼓 ～ Drum of Fantasy',
-        bgTop: '#1e1b4b', bgBot: '#4c1d95', accent: '#fde047',
-        boss: {
-          id: 'raiko', name: '堀川 雷鼓', title: '幻想のパーカッショニスト',
-          color: '#fde047', dress: '#7e22ce', hair: '#e9d5ff',
-          phases: [
-            { name: '通常攻撃', isSpell: false, hp: 7500, type: 'normal_ring' },
-            { name: '一鼓「暴れ龍の鼓動」', isSpell: true, hp: 10500, type: 'cranberry' },
-            { name: '二鼓「怨霊の雷鳴」', isSpell: true, hp: 12000, type: 'fourofakind' },
-            { name: '「ブルーレディショー」', isSpell: true, hp: 13600, type: 'rainbow' },
-            { name: '「幻想浄瑠璃」', isSpell: true, hp: 16000, type: 'qed495' }
-          ]
-        }
-      }
-    ]
   }
 };
 
 // ============================================================================
-// 3. BEST SCORE & TOTAL SCORE TABLE STORAGE (自己ベスト表・スコア合計表)
+// 3. BEST SCORE, TOTAL SCORE & PHANTASM UNLOCK STORAGE
 // ============================================================================
 const DIFF_ORDER = ['BEGINNER', 'EASY', 'NORMAL', 'HARD', 'LUNATIC'];
 const DIFF_LABELS = {
@@ -1899,7 +1898,58 @@ Object.keys(WORKS_DB).forEach(wId => {
   }
 });
 
-// 自己ベストは加算せず、各作品・難易度の最大自己ベストのみを保持する
+// 妖々夢のEXクリア状況（BEGINNER〜LUNATIC全クリアでPhantasm解放）
+let youyoumuExClears = JSON.parse(localStorage.getItem('touhou_youyoumu_ex_clears') || 'null') || {
+  BEGINNER: false,
+  EASY: false,
+  NORMAL: false,
+  HARD: false,
+  LUNATIC: false
+};
+
+function recordYouyoumuExClear(diff) {
+  if (DIFF_ORDER.includes(diff)) {
+    youyoumuExClears[diff] = true;
+    localStorage.setItem('touhou_youyoumu_ex_clears', JSON.stringify(youyoumuExClears));
+    updatePhantasmStatusUI();
+  }
+}
+
+function isPhantasmUnlocked() {
+  return DIFF_ORDER.every(d => !!youyoumuExClears[d]);
+}
+
+function updatePhantasmStatusUI() {
+  const clearedCount = DIFF_ORDER.filter(d => !!youyoumuExClears[d]).length;
+  const unlocked = isPhantasmUnlocked();
+
+  const cardTag = document.getElementById('cardPhantasmTag');
+  if (cardTag) {
+    cardTag.textContent = unlocked
+      ? 'Ph：八雲 紫【解放済！】'
+      : `Ph：八雲 紫（EX全難易度制覇で解放 ${clearedCount}/5）`;
+    cardTag.style.color = unlocked ? '#4ade80' : '#fde047';
+  }
+
+  const noticeEl = document.getElementById('phantasmNotice');
+  if (noticeEl) {
+    if (selectedWorkId === 'youyoumu') {
+      noticeEl.style.display = 'block';
+      const statusList = DIFF_ORDER.map(d => {
+        const mark = youyoumuExClears[d] ? '✔' : '・';
+        return `${mark}${DIFF_LABELS[d]}`;
+      }).join(' ');
+      if (unlocked) {
+        noticeEl.innerHTML = `<strong style="color:#4ade80;">【PHANTASM STAGE 解放済み】</strong><br>EX（八雲 藍）クリア後、八雲 紫が待つPhantasmステージへ突入します！`;
+      } else {
+        noticeEl.innerHTML = `<strong>【Phantasm解放条件】</strong> 初心者〜LUNATICすべてのEXをクリア (${clearedCount}/5)<br><span style="color:#fde047;">${statusList}</span>`;
+      }
+    } else {
+      noticeEl.style.display = 'none';
+    }
+  }
+}
+
 function recordBestScore(workId, diff, score) {
   if (!bestScores[workId]) {
     bestScores[workId] = { BEGINNER: 0, EASY: 0, NORMAL: 0, HARD: 0, LUNATIC: 0 };
@@ -2123,7 +2173,7 @@ function closeSettings() {
   if (game.state === 'PLAYING' &&
       document.getElementById('stateOverlay').classList.contains('hidden') &&
       document.getElementById('bestScoreOverlay').classList.contains('hidden') &&
-        document.getElementById('totalScoreOverlay').classList.contains('hidden')) {
+      document.getElementById('totalScoreOverlay').classList.contains('hidden')) {
     game.paused = false;
   }
 }
@@ -2155,12 +2205,13 @@ const ctx = canvas.getContext('2d');
 const W = 480;
 const H = 640;
 
+// 難易度ごとに弾速・弾幕密度・スコア倍率に加え、ボス体力倍率(hp)を設定
 const DIFF_MULT = {
-  BEGINNER: { speed: 0.72, density: 0.68, score: 0.5 },
-  EASY:     { speed: 0.78, density: 0.72, score: 0.8 },
-  NORMAL:   { speed: 1.00, density: 1.00, score: 1.0 },
-  HARD:     { speed: 1.24, density: 1.30, score: 1.4 },
-  LUNATIC:  { speed: 1.48, density: 1.65, score: 2.0 }
+  BEGINNER: { speed: 0.72, density: 0.68, score: 0.5, hp: 0.75 },
+  EASY:     { speed: 0.78, density: 0.72, score: 0.8, hp: 0.85 },
+  NORMAL:   { speed: 1.00, density: 1.00, score: 1.0, hp: 1.00 },
+  HARD:     { speed: 1.24, density: 1.30, score: 1.4, hp: 1.30 },
+  LUNATIC:  { speed: 1.48, density: 1.65, score: 2.0, hp: 1.65 }
 };
 
 const keys = {};
@@ -2247,8 +2298,8 @@ function selectWork(workId) {
 
   document.getElementById('sideWorkTitle').textContent = w.title;
   document.getElementById('sideWorkSub').textContent = w.enShort;
-  document.getElementById('mechTitle').textContent = w.mechTitle;
-  document.getElementById('mechDesc').textContent = w.mechDesc;
+
+  updatePhantasmStatusUI();
 
   document.getElementById('workSelectOverlay').classList.add('hidden');
   document.getElementById('titleOverlay').classList.remove('hidden');
@@ -2260,6 +2311,7 @@ function backToWorkSelect() {
   game.paused = false;
   clearAllEntities();
   soundEngine.stopBgm();
+  updatePhantasmStatusUI();
   document.getElementById('titleOverlay').classList.add('hidden');
   document.getElementById('stateOverlay').classList.add('hidden');
   document.getElementById('workSelectOverlay').classList.remove('hidden');
@@ -2295,8 +2347,6 @@ const game = {
   power: 1.0,
   graze: 0,
   spellGauge: 0,
-  workMeter: 0,
-  cherryBarrier: false,
   shakeTimer: 0,
   timeStopTimer: 0,
   bgScroll: 0,
@@ -2358,8 +2408,6 @@ function startGame() {
   game.power = 1.0;
   game.graze = 0;
   game.spellGauge = 0;
-  game.workMeter = game.workId === 'koumakyou' ? 100 : (game.workId === 'kishinjou' ? 35 : 0);
-  game.cherryBarrier = false;
   game.state = 'PLAYING';
   game.paused = false;
 
@@ -2485,7 +2533,7 @@ function updatePlayer() {
     p.shotTimer = 4;
   }
 
-  const magnetDist = game.workId === 'kishinjou' ? (62 + game.workMeter * 0.85) : 62;
+  const magnetDist = 62;
   if (p.y < H * 0.24) {
     game.items.forEach(it => { it.magnet = true; });
   } else {
@@ -2641,10 +2689,6 @@ function updateActiveSpell() {
     game.enemyBullets = [];
   }
 
-  const meterBonus = ['fuujinroku', 'kishinjou', 'seirensen'].includes(game.workId)
-    ? (1 + game.workMeter * 0.003)
-    : 1;
-
   if (sp.type === 'reimu') {
     sp.orbs.forEach((orb) => {
       orb.trail.push({ x: orb.x, y: orb.y });
@@ -2675,7 +2719,7 @@ function updateActiveSpell() {
         spawnParticles(orb.x, orb.y, orb.color, 2);
       }
 
-      damageArea(orb.x, orb.y, 48, 18 * meterBonus);
+      damageArea(orb.x, orb.y, 48, 18);
     });
   } else {
     sp.x += (game.player.x - sp.x) * 0.25;
@@ -2684,12 +2728,12 @@ function updateActiveSpell() {
     const beamHalfW = 82;
     game.enemies.forEach(en => {
       if (Math.abs(en.x - sp.x) < beamHalfW + en.r && en.y < sp.y) {
-        damageEnemy(en, 24 * meterBonus, false);
+        damageEnemy(en, 24, false);
       }
     });
     if (game.boss && game.boss.enterTimer <= 0) {
       if (Math.abs(game.boss.x - sp.x) < beamHalfW + 34 && game.boss.y < sp.y) {
-        damageBoss(28 * meterBonus, false);
+        damageBoss(28, false);
       }
     }
 
@@ -2708,10 +2752,10 @@ function updateActiveSpell() {
     if (sp.type === 'reimu') {
       sp.orbs.forEach(o => {
         spawnParticles(o.x, o.y, o.color, 22);
-        damageArea(o.x, o.y, 105, 220 * meterBonus);
+        damageArea(o.x, o.y, 105, 220);
       });
     } else {
-      damageArea(sp.x, sp.y * 0.45, 240, 420 * meterBonus);
+      damageArea(sp.x, sp.y * 0.45, 240, 420);
     }
     game.shakeTimer = 25;
     soundEngine.playEnemyKill();
@@ -2759,13 +2803,37 @@ function updateStageDirector() {
   if (game.stageClearTimer > 0) {
     game.stageClearTimer--;
     if (game.stageClearTimer === 0) {
+      const finishedStage = work.stages[game.stageIdx];
+
+      // 妖々夢のStage 7 (EXTRA STAGE) クリア時の処理
+      if (game.workId === 'youyoumu' && finishedStage.num === 7) {
+        recordYouyoumuExClear(game.diff);
+        if (isPhantasmUnlocked() && game.stageIdx + 1 < work.stages.length) {
+          loadStage(game.stageIdx + 1); // Stage 8: PHANTASM STAGE (八雲 紫) へ進行
+        } else {
+          const clearedCount = DIFF_ORDER.filter(d => !!youyoumuExClears[d]).length;
+          game.state = 'VICTORY';
+          soundEngine.stopBgm();
+          recordBestScore(game.workId, game.diff, game.score);
+          showEndOverlay(
+            'EXTRA STAGE CLEAR!',
+            `八雲 藍を撃破！（Phantasm解放進捗: ${clearedCount}/5 難易度）`,
+            false
+          );
+        }
+        return;
+      }
+
       if (game.stageIdx + 1 < work.stages.length) {
         loadStage(game.stageIdx + 1);
       } else {
         game.state = 'VICTORY';
         soundEngine.stopBgm();
         recordBestScore(game.workId, game.diff, game.score);
-        showEndOverlay('ALL STAGE CLEAR!', `${work.title} 完全解決！おめでとうございます！`, false);
+        const clearMsg = finishedStage.num === 8
+          ? `${work.title} Phantasm（八雲 紫）完全制覇！おめでとうございます！`
+          : `${work.title} 完全解決！おめでとうございます！`;
+        showEndOverlay('ALL STAGE CLEAR!', clearMsg, false);
       }
     }
     return;
@@ -2781,13 +2849,14 @@ function updateStageDirector() {
 
   if (t >= 60 && t <= 340 && t % Math.max(16, Math.round(28 / mult.density)) === 0) {
     const fromLeft = (Math.floor(t / 28) % 2) === 0;
+    const baseHp = 45 + stNum * 15;
     game.enemies.push({
       x: fromLeft ? 70 : W - 70,
       y: -18,
       vx: fromLeft ? 1.1 : -1.1,
       vy: 2.2,
-      hp: 45 + stNum * 15,
-      maxHp: 45 + stNum * 15,
+      hp: baseHp,
+      maxHp: baseHp,
       r: 14,
       color: st.accent,
       type: 'fairy',
@@ -2797,14 +2866,15 @@ function updateStageDirector() {
   }
 
   if (t === 390 || t === 520) {
+    const baseHp = 65 + stNum * 20;
     for (let i = -2; i <= 2; i++) {
       game.enemies.push({
         x: W / 2 + i * 68,
         y: -25 - Math.abs(i) * 24,
         vx: 0,
         vy: 1.85,
-        hp: 65 + stNum * 20,
-        maxHp: 65 + stNum * 20,
+        hp: baseHp,
+        maxHp: baseHp,
         r: 16,
         color: '#fb7185',
         type: 'spirit',
@@ -2815,13 +2885,14 @@ function updateStageDirector() {
   }
 
   if (t === 720) {
+    const midHp = Math.round((460 + stNum * 120) * mult.hp);
     game.enemies.push({
       x: W / 2,
       y: -30,
       vx: 0,
       vy: 1.5,
-      hp: 460 + stNum * 120,
-      maxHp: 460 + stNum * 120,
+      hp: midHp,
+      maxHp: midHp,
       r: 24,
       color: '#fde047',
       type: 'midboss',
@@ -2832,13 +2903,14 @@ function updateStageDirector() {
 
   if (t >= 860 && t <= 1120 && t % 24 === 0) {
     const rx = 50 + Math.random() * (W - 100);
+    const baseHp = 55 + stNum * 16;
     game.enemies.push({
       x: rx,
       y: -18,
       vx: (W / 2 - rx) * 0.004,
       vy: 2.5,
-      hp: 55 + stNum * 16,
-      maxHp: 55 + stNum * 16,
+      hp: baseHp,
+      maxHp: baseHp,
       r: 14,
       color: '#38bdf8',
       type: 'fairy',
@@ -2859,7 +2931,10 @@ function spawnBoss() {
   game.enemyBullets = [];
   soundEngine.startBgm(game.workId, st.num, true);
 
+  const hpScale = DIFF_MULT[game.diff].hp;
   const firstPhase = bDef.phases[0];
+  const scaledHp = Math.round(firstPhase.hp * hpScale);
+
   game.boss = {
     id: bDef.id,
     name: bDef.name,
@@ -2873,8 +2948,8 @@ function spawnBoss() {
     isSpellActive: firstPhase.isSpell,
     spellType: firstPhase.type,
     spellDeclareTimer: firstPhase.isSpell ? 140 : 0,
-    hp: firstPhase.hp,
-    maxHp: firstPhase.hp,
+    hp: scaledHp,
+    maxHp: scaledHp,
     x: W / 2,
     y: -50,
     targetX: W / 2,
@@ -2886,11 +2961,14 @@ function spawnBoss() {
 }
 
 function triggerBossSpellCard(b, phase) {
+  const hpScale = DIFF_MULT[game.diff].hp;
+  const scaledHp = Math.round(phase.hp * hpScale);
+
   b.spellName = phase.name;
   b.isSpellActive = phase.isSpell;
   b.spellType = phase.type;
-  b.hp = phase.hp;
-  b.maxHp = phase.hp;
+  b.hp = scaledHp;
+  b.maxHp = scaledHp;
   b.timer = 0;
   b.targetX = W / 2;
   b.targetY = 130;
@@ -3160,7 +3238,7 @@ function spawnEnemyBullet(x, y, vx, vy, color, r = 5, extra = {}) {
 }
 
 // ============================================================================
-// 8. COLLISIONS, WORK MECHANICS & DAMAGE HANDLING
+// 8. COLLISIONS & DAMAGE HANDLING
 // ============================================================================
 function updateBulletsAndCollisions() {
   for (let i = game.playerBullets.length - 1; i >= 0; i--) {
@@ -3247,16 +3325,6 @@ function updateBulletsAndCollisions() {
       game.score += Math.round(250 * DIFF_MULT[game.diff].score);
       soundEngine.playGraze();
       spawnParticles(p.x + (eb.x - p.x) * 0.5, p.y + (eb.y - p.y) * 0.5, '#ffffff', 2);
-
-      if (game.workId === 'youyoumu' && !game.cherryBarrier) {
-        game.workMeter = Math.min(100, game.workMeter + 3.5);
-        if (game.workMeter >= 100) {
-          game.cherryBarrier = true;
-          spawnParticles(p.x, p.y, '#f472b6', 18);
-        }
-      } else if (['chireiden', 'seirensen', 'kishinjou'].includes(game.workId)) {
-        game.workMeter = Math.min(100, game.workMeter + 2.5);
-      }
     }
 
     if (p.invuln <= 0 && dist < hitRadius + eb.r * 0.72) {
@@ -3283,13 +3351,7 @@ function updateBulletsAndCollisions() {
         game.power = Math.min(4.0, Number((game.power + 0.1).toFixed(2)));
         game.score += Math.round(500 * DIFF_MULT[game.diff].score);
       } else {
-        const meterMult = ['fuujinroku', 'seirensen', 'kishinjou'].includes(game.workId)
-          ? (1 + game.workMeter * 0.01)
-          : 1;
-        game.score += Math.round(2000 * meterMult * DIFF_MULT[game.diff].score);
-        if (['fuujinroku', 'seirensen', 'kishinjou'].includes(game.workId)) {
-          game.workMeter = Math.min(100, game.workMeter + 4);
-        }
+        game.score += Math.round(2000 * DIFF_MULT[game.diff].score);
       }
       game.items.splice(i, 1);
       continue;
@@ -3321,13 +3383,6 @@ function damageEnemy(en, dmg, fromPlayerShot, idxOverride) {
     soundEngine.playEnemyKill();
     spawnParticles(en.x, en.y, en.color, 14);
     game.score += Math.round((en.type === 'midboss' ? 8000 : 1200) * DIFF_MULT[game.diff].score);
-
-    if (game.workId === 'youyoumu' && !game.cherryBarrier) {
-      game.workMeter = Math.min(100, game.workMeter + 6);
-      if (game.workMeter >= 100) game.cherryBarrier = true;
-    } else if (['seirensen', 'kishinjou'].includes(game.workId)) {
-      game.workMeter = Math.min(100, game.workMeter + 5);
-    }
 
     const dropCount = en.type === 'midboss' ? 6 : 1;
     for (let k = 0; k < dropCount; k++) {
@@ -3384,25 +3439,11 @@ function damageBoss(dmg, fromPlayerShot) {
 }
 
 function onPlayerHit() {
-  if (game.workId === 'youyoumu' && game.cherryBarrier) {
-    game.cherryBarrier = false;
-    game.workMeter = 0;
-    game.player.invuln = 110;
-    game.shakeTimer = 18;
-    soundEngine.playSpell();
-    spawnParticles(game.player.x, game.player.y, '#f472b6', 32);
-    game.enemyBullets = [];
-    return;
-  }
-
   soundEngine.playPichuun();
   game.shakeTimer = 28;
   spawnParticles(game.player.x, game.player.y, '#ff1e56', 36);
   game.lives--;
   game.power = Math.max(1.0, Number((game.power - 0.5).toFixed(2)));
-  if (['fuujinroku', 'kishinjou'].includes(game.workId)) {
-    game.workMeter = Math.max(0, game.workMeter - 30);
-  }
   if (game.lives <= 0) {
     game.lives = 0;
     recordBestScore(game.workId, game.diff, game.score);
@@ -3426,7 +3467,7 @@ function showEndOverlay(title, sub, isGameOver) {
     bigEl.style.display = 'block';
   } else {
     titleEl.style.display = 'block';
-    titleEl.style.fontSize = '26px';
+    titleEl.style.fontSize = '24px';
     titleEl.textContent = title;
     bigEl.style.display = 'none';
   }
@@ -3652,9 +3693,14 @@ function render() {
     ctx.fillText(st.name + ' CLEAR!', W / 2, 258);
     ctx.fillStyle = '#ffffff';
     ctx.font = '14px serif';
-    const nextMsg = (game.stageIdx + 1 < work.stages.length)
-      ? '次のステージへ進行します……'
-      : '全ステージ制覇！エンディングへ……';
+    let nextMsg = '全ステージ制覇！エンディングへ……';
+    if (game.workId === 'youyoumu' && st.num === 7) {
+      nextMsg = isPhantasmUnlocked()
+        ? '全難易度EX制覇達成！PHANTASM STAGEへ突入します……'
+        : 'EXTRA STAGE クリア！（全難易度EX制覇でPhantasm解放）';
+    } else if (game.stageIdx + 1 < work.stages.length) {
+      nextMsg = '次のステージへ進行します……';
+    }
     ctx.fillText(nextMsg, W / 2, 288);
     ctx.restore();
   }
@@ -3670,10 +3716,26 @@ function renderWorkBackdrop(work, st) {
     ctx.arc(W / 2, 165, 115, 0, Math.PI * 2);
     ctx.fill();
   } else if (work.bgEffect === 'sakura') {
-    ctx.strokeStyle = 'rgba(244, 114, 182, 0.14)';
+    ctx.strokeStyle = st.num === 8 ? 'rgba(232, 121, 249, 0.24)' : 'rgba(244, 114, 182, 0.14)';
     ctx.lineWidth = 3;
     ctx.beginPath();
     ctx.arc(W / 2, 175, 130, 0, Math.PI * 2);
+    ctx.stroke();
+  } else if (work.bgEffect === 'full_moon') {
+    // 東方永夜抄：夜空に浮かぶ満月と竹林シルエット
+    const moonGrad = ctx.createRadialGradient(W / 2, 155, 18, W / 2, 155, 125);
+    moonGrad.addColorStop(0, st.num >= 6 ? 'rgba(254, 240, 138, 0.34)' : 'rgba(254, 249, 195, 0.22)');
+    moonGrad.addColorStop(0.55, 'rgba(167, 139, 250, 0.10)');
+    moonGrad.addColorStop(1, 'rgba(0, 0, 0, 0)');
+    ctx.fillStyle = moonGrad;
+    ctx.beginPath();
+    ctx.arc(W / 2, 155, 125, 0, Math.PI * 2);
+    ctx.fill();
+
+    ctx.strokeStyle = 'rgba(254, 240, 138, 0.22)';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.arc(W / 2, 155, 76, 0, Math.PI * 2);
     ctx.stroke();
   } else if (work.bgEffect === 'autumn_leaves') {
     ctx.fillStyle = 'rgba(245, 158, 11, 0.1)';
@@ -3691,7 +3753,6 @@ function renderWorkBackdrop(work, st) {
     ctx.arc(W / 2, 170, 140, 0, Math.PI * 2);
     ctx.fill();
   } else if (work.bgEffect === 'ufo_aura') {
-    // Blooming Flower Mandala Silhouette
     ctx.strokeStyle = 'rgba(192, 132, 252, 0.18)';
     ctx.lineWidth = 2;
     for (let k = 0; k < 8; k++) {
@@ -3700,16 +3761,6 @@ function renderWorkBackdrop(work, st) {
       ctx.arc(W / 2 + Math.cos(a) * 55, 170 + Math.sin(a) * 55, 55, 0, Math.PI * 2);
       ctx.stroke();
     }
-  } else if (work.bgEffect === 'mallet_stars') {
-    // Miracle Mallet & Inverted Castle Silhouette
-    ctx.strokeStyle = 'rgba(96, 165, 250, 0.2)';
-    ctx.lineWidth = 2;
-    ctx.strokeRect(W / 2 - 80, 105, 160, 75);
-    ctx.beginPath();
-    ctx.moveTo(W / 2 - 95, 105);
-    ctx.lineTo(W / 2, 195);
-    ctx.lineTo(W / 2 + 95, 105);
-    ctx.stroke();
   }
 
   game.ambientParticles.forEach(ap => {
@@ -3730,6 +3781,11 @@ function renderWorkBackdrop(work, st) {
       ctx.beginPath();
       ctx.ellipse(0, 0, ap.size, ap.size * 0.55, 0, 0, Math.PI * 2);
       ctx.fill();
+    } else if (work.bgEffect === 'full_moon') {
+      ctx.fillStyle = 'rgba(254, 240, 138, 0.42)';
+      ctx.beginPath();
+      ctx.arc(0, 0, ap.size * 0.52, 0, Math.PI * 2);
+      ctx.fill();
     } else if (work.bgEffect === 'autumn_leaves') {
       ctx.fillStyle = 'rgba(251, 146, 60, 0.42)';
       ctx.fillRect(-ap.size / 2, -ap.size / 2, ap.size, ap.size);
@@ -3738,9 +3794,6 @@ function renderWorkBackdrop(work, st) {
       ctx.beginPath();
       ctx.arc(0, 0, ap.size * 0.6, 0, Math.PI * 2);
       ctx.fill();
-    } else if (work.bgEffect === 'mallet_stars') {
-      ctx.fillStyle = 'rgba(147, 197, 253, 0.45)';
-      ctx.fillRect(-ap.size * 0.4, -ap.size * 0.4, ap.size * 0.8, ap.size * 0.8);
     } else {
       ctx.fillStyle = 'rgba(255, 77, 121, 0.28)';
       ctx.beginPath();
@@ -3842,17 +3895,6 @@ function renderPlayer() {
 
   if (p.invuln > 0 && Math.floor(p.invuln / 4) % 2 === 0) {
     ctx.globalAlpha = 0.55;
-  }
-
-  if (game.workId === 'youyoumu' && game.cherryBarrier) {
-    ctx.save();
-    ctx.strokeStyle = '#f472b6';
-    ctx.lineWidth = 2.5;
-    ctx.setLineDash([6, 4]);
-    ctx.beginPath();
-    ctx.arc(p.x, p.y, 26, game.animFrame * 0.05, game.animFrame * 0.05 + Math.PI * 2);
-    ctx.stroke();
-    ctx.restore();
   }
 
   [p.optLeft, p.optRight].forEach(opt => {
@@ -4188,6 +4230,44 @@ function renderBoss(b) {
       }
       ctx.restore();
     }
+  } else if (b.id === 'yukari') {
+    // 八雲 紫：背後のスキマ（境界の裂け目）と紅白リボン装飾
+    for (let s of [-1, 1]) {
+      ctx.save();
+      ctx.translate(s * 34, -4);
+      ctx.rotate(s * 0.28);
+      ctx.fillStyle = '#1e0829';
+      ctx.strokeStyle = '#e879f9';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 10, 22, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+      ctx.fillStyle = '#ff1e56';
+      ctx.beginPath();
+      ctx.arc(0, 0, 4, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+  } else if (b.id === 'mokou') {
+    // 藤原 妹紅：不死鳥の炎翼
+    for (let s of [-1, 1]) {
+      ctx.save();
+      ctx.scale(s, 1);
+      const flameGrad = ctx.createLinearGradient(6, 0, 52, -14);
+      flameGrad.addColorStop(0, '#fde047');
+      flameGrad.addColorStop(0.5, '#fb923c');
+      flameGrad.addColorStop(1, 'rgba(220, 38, 38, 0.2)');
+      ctx.fillStyle = flameGrad;
+      ctx.beginPath();
+      ctx.moveTo(6, 2);
+      ctx.quadraticCurveTo(28, -24, 52, -12);
+      ctx.quadraticCurveTo(36, 4, 46, 12);
+      ctx.lineTo(14, 10);
+      ctx.closePath();
+      ctx.fill();
+      ctx.restore();
+    }
   } else if (b.id === 'cirno') {
     ctx.fillStyle = 'rgba(125, 211, 252, 0.75)';
     for (let s of [-1, 1]) {
@@ -4232,26 +4312,6 @@ function renderBoss(b) {
     ctx.beginPath();
     ctx.arc(24, 4, 10, 0, Math.PI * 2);
     ctx.fill();
-  } else if (b.id === 'yuuka') {
-    // Sunflower Parasol
-    ctx.strokeStyle = '#fde047';
-    ctx.lineWidth = 2.5;
-    ctx.beginPath();
-    ctx.arc(22, -10, 16, Math.PI, Math.PI * 2);
-    ctx.stroke();
-    ctx.beginPath();
-    ctx.moveTo(22, -10);
-    ctx.lineTo(14, 16);
-    ctx.stroke();
-  } else if (b.id === 'shinmyoumaru') {
-    // Miracle Mallet (Uchide no Kozuchi)
-    ctx.fillStyle = '#fbbf24';
-    ctx.strokeStyle = '#ef4444';
-    ctx.lineWidth = 1.5;
-    ctx.beginPath();
-    ctx.arc(22, 4, 8, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.stroke();
   }
 
   ctx.fillStyle = b.dress;
@@ -4263,7 +4323,7 @@ function renderBoss(b) {
   ctx.closePath();
   ctx.fill();
 
-  if (['sakuya', 'remilia', 'flandre', 'alice', 'sanae', 'shinmyoumaru'].includes(b.id)) {
+  if (['sakuya', 'remilia', 'flandre', 'alice', 'sanae', 'reimu_boss', 'kaguya'].includes(b.id)) {
     ctx.fillStyle = '#ffffff';
     ctx.beginPath();
     ctx.moveTo(-9, 22);
@@ -4284,8 +4344,8 @@ function renderBoss(b) {
   ctx.arc(0, -11, 8.5, 0, Math.PI);
   ctx.fill();
 
-  if (['remilia', 'flandre', 'patchouli', 'yuyuko', 'medicine'].includes(b.id)) {
-    ctx.fillStyle = b.id === 'patchouli' ? '#e9d5ff' : '#fbcfe8';
+  if (['remilia', 'flandre', 'patchouli', 'yuyuko', 'yukari'].includes(b.id)) {
+    ctx.fillStyle = b.id === 'patchouli' ? '#e9d5ff' : (b.id === 'yukari' ? '#f3e8ff' : '#fbcfe8');
     ctx.beginPath();
     ctx.ellipse(0, -21, 14, 6, 0, 0, Math.PI * 2);
     ctx.fill();
@@ -4293,8 +4353,8 @@ function renderBoss(b) {
     ctx.beginPath();
     ctx.arc(-8, -21, 3.5, 0, Math.PI * 2);
     ctx.fill();
-  } else if (['suwako', 'koishi', 'eiki'].includes(b.id)) {
-    ctx.fillStyle = b.id === 'suwako' ? '#a16207' : (b.id === 'eiki' ? '#065f46' : '#1f2937');
+  } else if (['suwako', 'koishi', 'keine'].includes(b.id)) {
+    ctx.fillStyle = b.id === 'suwako' ? '#a16207' : (b.id === 'keine' ? '#1e3a8a' : '#1f2937');
     ctx.beginPath();
     ctx.ellipse(0, -20, 16, 5, 0, 0, Math.PI * 2);
     ctx.fill();
@@ -4634,12 +4694,6 @@ function updateUI() {
   document.getElementById('uiPower').textContent = game.power.toFixed(2) + ' / 4.00';
   document.getElementById('uiGraze').textContent = String(game.graze);
 
-  if (game.workId === 'youyoumu') {
-    document.getElementById('mechVal').textContent = game.cherryBarrier ? '結界展開中!' : Math.floor(game.workMeter) + '%';
-  } else {
-    document.getElementById('mechVal').textContent = Math.floor(game.workMeter) + '%';
-  }
-
   const pct = Math.floor(game.spellGauge);
   document.getElementById('uiSpellPct').textContent = pct + '%';
   const bar = document.getElementById('uiSpellBar');
@@ -4675,6 +4729,7 @@ function gameLoop(now) {
 }
 
 updateKeyBindUI();
+updatePhantasmStatusUI();
 updateUI();
 requestAnimationFrame(gameLoop);
 </script>
